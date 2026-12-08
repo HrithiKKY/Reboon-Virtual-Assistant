@@ -98,7 +98,7 @@ Never upload your API keys to GitHub.
 
 ## 👨‍💻 Developer
 
-**HrithiKKY**
+**Hrithik**
 
 GitHub: [HrithiKKY](https://github.com/HrithiKKY)
 
